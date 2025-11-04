@@ -1,0 +1,11 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# OS - Windows
+desktop.ini
+Thumbs.db
+
+# OS - macOS
+.DS_Store
